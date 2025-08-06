@@ -3,7 +3,7 @@
     "_comment": "Instead use: scripts/update-status-go.sh <rev>",
     "owner": "status-im",
     "repo": "status-go",
-    "version": "v10.29.6",
-    "commit-sha1": "d9d9fd2391efe378757779806826cbb253a78c42",
-    "src-sha256": "01xalqi53i16v38svpv6j71yqzzs7wfm4k73abhpq9l0rsqksx34"
+    "version": "137eee34975b8869d3c276d1c893dc62e764ec1f",
+    "commit-sha1": "137eee34975b8869d3c276d1c893dc62e764ec1f",
+    "src-sha256": "0qryy5m926ghv15hkhamd4dzsiz7dn3cllvszqsc8sk1ylrgd1za"
 }
